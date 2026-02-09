@@ -34,7 +34,7 @@ setup(
     long_description_content_type="text/markdown",
     author="Bradley Axen",
     author_email="baxen@squareup.com",
-    packages=find_packages(),
+    packages=find_packages(exclude=["tests", "tests.*"]),
     include_package_data=True,
     install_requires=requirements,
     extras_require=extras_require,
