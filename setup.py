@@ -10,7 +10,7 @@ requirements = [
     "pandas",
     "fsspec>=2021.7.0",
     "gcsfs>=2021.7.0",
-    "s3fs",
+    "s3fs>=2021.7.0",
     "pyarrow",
     "fastavro",
     "wrapt",
@@ -25,7 +25,7 @@ extras_require["dev"] = set(sum(extras_require.values(), []))
 
 setup(
     name="sq-blocks",
-    version="0.9.4",
+    version="0.9.5",
     description=(
         "Blocks provides a simple interface to read, organize, and manipulate structured data"
         " in files on local and cloud storage"
