@@ -6,10 +6,12 @@ workflows:
     '.github/workflows/python-app.yml':
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-python@v2.3.4'
-        - 'github/gh-actions-lock@verify/v0.5.1'
     '.github/workflows/python-publish.yml':
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-python@v2.3.4'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.8.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v2.8.0':
         ref: 'v2.8.0'
